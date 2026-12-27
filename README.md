@@ -3,7 +3,8 @@
 Perfil enfocado en ciberseguridad, automatizacion, infraestructura y desarrollo de herramientas practicas.
 
 [![Website](https://img.shields.io/badge/Website-marcvspt.tech-1f6feb?style=for-the-badge)](https://www.marcvspt.tech)
-[![CyberEvents%20MX](https://img.shields.io/badge/Landing-cemx.marcvspt.tech-481feb?style=for-the-badge)](https://cemx.marcvspt.tech)
+[![AdventSec](https://img.shields.io/badge/Landing-adventsec.com-a8d58d?style=for-the-badge)](https://adventsec.com)
+[![Open Personal Resource Planning](https://img.shields.io/badge/Tool-oprp.marcvspt.tech-481feb?style=for-the-badge)](https://oprp.marcvspt.tech)
 [![CyberThreat%20AI](https://img.shields.io/badge/Tool-ctai.marcvspt.tech-7e1feb?style=for-the-badge)](https://ctai.marcvspt.tech)
 [![GitHub](https://img.shields.io/badge/GitHub-marcvspt-181717?style=for-the-badge&logo=github)](https://github.com/marcvspt)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/marcvspt)
@@ -16,15 +17,14 @@ Perfil enfocado en ciberseguridad, automatizacion, infraestructura y desarrollo 
 
 ## Proyectos principales
 
-### CyberEvents MX
+### 1. AdventSec
 
-Sitio que recopila y centraliza información de eventos actuales y pasados relacionados a la ciberseguridad en México
+Sitio de retos de ciberseguridad para la temporada de Invierno, inspirado en los retos del [AdventJS de MiduDev](https://adventjs.dev).
 
-- Repo: [marcvspt/cyberevents-mx](https://github.com/marcvspt/cyberevents-mx)
-- Web: [cemx.marcvspt.tech](https://cemx.marcvspt.tech)
+- Web: [adventsec.com](https://adventsec.com)
 - Stack: Astro, Tailwind, TypeScript
 
-![Ejemplo de la web CyberEvents MX](cyberevents-mx.png)
+![Ejemplo de la web AdventSec](adventsec.png)
 
 ### 2. CyberThreat AI (CTAI)
 
