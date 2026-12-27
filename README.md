@@ -32,7 +32,7 @@ Plataforma para analizar IoCs (IP, dominio, hash) con fuentes CTI y soporte de I
 
 - Repo: [marcvspt/cyberthreat-ai](https://github.com/marcvspt/cyberthreat-ai)
 - Demo: [ctai.marcvspt.tech](https://ctai.marcvspt.tech)
-- Stack: Astro, TypeScript, React, Tailwind, OpenRouter, VirusTotal, AbuseIPDB, PolySwarm, Robtex
+- Stack: Astro, TypeScript, React, Tailwind, VirusTotal, AbuseIPDB, PolySwarm, Robtex
 
 ![Ejemplo de la web CyberThreat AI](cyberthreat-ai.png)
 
