@@ -72,7 +72,7 @@ Coleccion de scripts Bash para tareas de red, monitoreo y mantenimiento.
 
 ### 7. Simple Network Monitor (SNM)
 
-Daemon de monitoreo de conectividad por ping persistente, administrado completamente desde una sola CLI 
+Daemon de monitoreo de conectividad por ping persistente, administrado completamente desde una sola CLI
 
 - Repo: [marcvspt/snm](https://github.com/marcvspt/snm)
 - Incluye: escaneo de red, escaneo de puertos, limpieza de Docker, monitoreo de procesos
